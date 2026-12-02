@@ -2,7 +2,7 @@
 
 تطبيق متكامل لتحديد وحفظ ومشاركة الإحداثيات الجغرافية والمواقع بدقة عالية، مع تحديد اتجاه القبلة، أوقات الشروق والغروب، وحالة الاتصال بالأقمار الصناعية والشبكة.
 
-<img src="1.jpg" width="250" />
-<img src="2.jpg" width="250" />
-<img src="3.jpg" width="250" />
-<img src="4.jpg" width="250" />
+<img src="Screenshot_٠٠١٥٣٤_٢٠٢٦١٢٠٢_.jpg" width="250" />
+<img src="Screenshot_٠٠١٥٣٨_٢٠٢٦١٢٠٢_.jpg" width="250" />
+<img src="Screenshot_٠٠١٥٤٢_٢٠٢٦١٢٠٢_.jpg" width="250" />
+<img src="Screenshot_١٤٠٨٣٩_٢٠٢٦١٢٠٢_.jpg" width="250" />
