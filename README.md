@@ -1,8 +1,8 @@
-# تطبيق ذيب الدفه (Theeb Aldaffah)
+# تطبيق ذيب الدفه للإحداثيات (Theeb Aldaffah)
 
-تطبيق لحفظ ومشاركة الإحداثيات الجغرافية والمواقع بدقة وسهولة.
+تطبيق متكامل لتحديد وحفظ ومشاركة الإحداثيات الجغرافية والمواقع بدقة عالية، مع تحديد اتجاه القبلة، أوقات الشروق والغروب، وحالة الاتصال بالأقمار الصناعية والشبكة.
 
-<img src="Screenshot_20261202_001534.jpg" width="250" />
-<img src="Screenshot_20261202_001538.jpg" width="250" />
-<img src="Screenshot_20261202_001542.jpg" width="250" />
-<img src="Screenshot_ 20261 202_ 140839.jpg" width="250" />
+<img src="Screenshot_20261202_001534_.jpg" width="250" />
+<img src="Screenshot_20261202_001538_.jpg" width="250" />
+<img src="Screenshot_20261202_001542_.jpg" width="250" />
+<img src="Screenshot_20261202_140839_.jpg" width="250" />
